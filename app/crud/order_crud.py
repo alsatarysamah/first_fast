@@ -36,5 +36,5 @@ def get_all_order(db: Session) -> List[OrderResponse] | None:
 
     db_orders = db.query(OrderModel).all()
     if db_orders:
-        return [OrderResponse.model_validate(db_orders) for order in db_orders]
+        return [OrderResponse.model_validate(order) for order in db_orders]
     return None
