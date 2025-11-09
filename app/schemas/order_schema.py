@@ -14,6 +14,4 @@ class OrderResponse(BaseModel):
     total_amount: float
     tax: float
 
-    model_config = {
-        "from_attributes": True  # <-- required for from_orm in Pydantic v2
-    }
+    model_config = {"from_attributes": True}
